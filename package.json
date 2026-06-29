@@ -26,8 +26,8 @@
   "devDependencies": {
     "concurrently": "^10.0.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.0.7",
-    "snyk": "^1.1305.1"
+    "lint-staged": "^17.0.8",
+    "snyk": "^1.1305.2"
   },
   "lint-staged": {
     "api/src/**/*.ts": [
